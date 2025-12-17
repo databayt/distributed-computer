@@ -1,24 +1,19 @@
 [package]
-name = "dc-network"
+name = "oracle"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "P2P networking layer for Distributed Computer using libp2p"
+description = "GitHub and Git oracle for automatic contribution tracking"
 
 [dependencies]
-dc-core = { path = "../dc-core" }
+core = { path = "../core" }
 
-libp2p.workspace = true
 tokio.workspace = true
-futures.workspace = true
-async-trait.workspace = true
-borsh.workspace = true
+reqwest.workspace = true
+git2.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 thiserror.workspace = true
 tracing.workspace = true
 chrono.workspace = true
-
-[dev-dependencies]
-tokio-test = "0.4"

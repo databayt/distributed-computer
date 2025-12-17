@@ -1,5 +1,5 @@
 [package]
-name = "dc-consensus"
+name = "consensus"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
@@ -7,7 +7,7 @@ license.workspace = true
 description = "Proof of Contribution consensus for Distributed Computer"
 
 [dependencies]
-dc-core = { path = "../dc-core" }
+core = { path = "../core" }
 
 tokio.workspace = true
 borsh.workspace = true

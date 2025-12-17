@@ -15,7 +15,7 @@
 //! # Example
 //!
 //! ```no_run
-//! use dc_network::{NetworkService, NetworkConfig};
+//! use network::{NetworkService, NetworkConfig};
 //! use libp2p::identity::Keypair;
 //!
 //! #[tokio::main]

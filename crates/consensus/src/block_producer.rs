@@ -1,7 +1,7 @@
 //! Block production and leader selection
 
 use crate::{ValidatorSet, ValidatorInfo, ConsensusConfig};
-use dc_core::Block;
+use core::Block;
 
 /// Select block producer for a given slot
 pub fn select_block_producer(

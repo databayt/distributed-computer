@@ -14,7 +14,7 @@ pub mod block_producer;
 pub mod poc;
 pub mod por;
 
-use dc_core::{Block, Contribution, Identity};
+use core::{Block, Contribution, Identity};
 use borsh::{BorshDeserialize, BorshSerialize};
 use serde::{Deserialize, Serialize};
 

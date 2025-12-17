@@ -6,7 +6,7 @@
 //! 3. Verifying contributor identity
 //! 4. Cross-checking with other validators
 
-use dc_core::{
+use core::{
     Contribution, ContributionStatus, ContributionReference, Identity,
     DCError, DCResult,
     PEER_VALIDATION_THRESHOLD, MIN_ACCOUNT_AGE_MONTHS,

@@ -1,5 +1,5 @@
 [package]
-name = "dc-node"
+name = "node"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
@@ -7,15 +7,15 @@ license.workspace = true
 description = "Distributed Computer node binary"
 
 [[bin]]
-name = "dc-node"
+name = "node"
 path = "src/main.rs"
 
 [dependencies]
-dc-core = { path = "../dc-core" }
-dc-consensus = { path = "../dc-consensus" }
-dc-network = { path = "../dc-network" }
-dc-storage = { path = "../dc-storage" }
-dc-oracle = { path = "../dc-oracle" }
+core = { path = "../core" }
+consensus = { path = "../consensus" }
+network = { path = "../network" }
+storage = { path = "../storage" }
+oracle = { path = "../oracle" }
 
 tokio.workspace = true
 clap.workspace = true

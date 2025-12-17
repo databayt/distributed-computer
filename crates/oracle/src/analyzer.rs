@@ -6,7 +6,7 @@
 //! - Anti-gaming detection
 
 use crate::{DetectedContribution, QualitySignals};
-use dc_core::{ContributionType, Complexity};
+use core::{ContributionType, Complexity};
 
 /// Analyze a detected contribution for quality and impact
 pub fn analyze_contribution(contribution: &DetectedContribution) -> AnalysisResult {
@@ -99,7 +99,7 @@ fn calculate_confidence(contribution: &DetectedContribution) -> f64 {
     let mut confidence = 0.5; // Base confidence
 
     // GitHub reference increases confidence
-    if matches!(&contribution.reference, dc_core::ContributionReference::GitHub { .. }) {
+    if matches!(&contribution.reference, core::ContributionReference::GitHub { .. }) {
         confidence += 0.3;
     }
 
@@ -128,7 +128,7 @@ pub fn detect_churn(
 #[cfg(test)]
 mod tests {
     use super::*;
-    use dc_core::ContributionReference;
+    use core::ContributionReference;
 
     #[test]
     fn test_analysis() {
@@ -136,7 +136,7 @@ mod tests {
             reference: ContributionReference::GitHub {
                 owner: "test".into(),
                 repo: "repo".into(),
-                reference_type: dc_core::GitHubReferenceType::PullRequest,
+                reference_type: core::GitHubReferenceType::PullRequest,
                 reference_id: "1".into(),
             },
             contribution_type: ContributionType::Code {

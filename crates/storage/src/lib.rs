@@ -10,7 +10,7 @@
 pub mod rocks;
 pub mod state;
 
-use dc_core::{Block, Contribution, Identity, Proposal, DCError, DCResult};
+use core::{Block, Contribution, Identity, Proposal, DCError, DCResult};
 use borsh::{BorshDeserialize, BorshSerialize};
 
 /// Storage key prefixes for different data types

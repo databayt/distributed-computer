@@ -6,7 +6,7 @@
 //! - Governance state
 
 use std::collections::HashMap;
-use dc_core::{Identity, DCResult};
+use core::{Identity, DCResult};
 
 /// Current network state
 #[derive(Debug, Default)]
@@ -43,10 +43,10 @@ impl NetworkState {
     /// Transfer points between contributors
     pub fn transfer(&mut self, from: &[u8; 32], to: &[u8; 32], amount: u64) -> DCResult<()> {
         let from_balance = self.balances.get_mut(from)
-            .ok_or(dc_core::DCError::IdentityNotFound)?;
+            .ok_or(core::DCError::IdentityNotFound)?;
 
         if *from_balance < amount {
-            return Err(dc_core::DCError::InsufficientReputation {
+            return Err(core::DCError::InsufficientReputation {
                 required: amount,
                 actual: *from_balance,
             });

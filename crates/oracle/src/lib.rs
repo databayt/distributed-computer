@@ -13,7 +13,7 @@ pub mod github;
 pub mod git;
 pub mod analyzer;
 
-use dc_core::{Contribution, ContributionType, ContributionReference, GitHubReferenceType, Complexity};
+use core::{Contribution, ContributionType, ContributionReference, GitHubReferenceType, Complexity};
 use serde::{Deserialize, Serialize};
 
 /// GitHub API configuration

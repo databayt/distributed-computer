@@ -1,7 +1,7 @@
 //! RocksDB implementation of Storage trait
 
 use rocksdb::{DB, Options, ColumnFamilyDescriptor};
-use dc_core::{Block, Contribution, Identity, Proposal, DCError, DCResult};
+use core::{Block, Contribution, Identity, Proposal, DCError, DCResult};
 use crate::{Storage, prefixes};
 use borsh::{BorshDeserialize, BorshSerialize};
 use std::path::Path;

@@ -1,7 +1,7 @@
 //! Local Git repository analysis
 
 use git2::{Repository, Commit, Diff, DiffStats};
-use dc_core::{DCError, DCResult};
+use core::{DCError, DCResult};
 use std::path::Path;
 
 /// Local Git analyzer

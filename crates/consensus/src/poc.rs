@@ -3,7 +3,7 @@
 //! Validator selection weight based on historical contribution scores.
 //! Contributors who have delivered more value have more weight in consensus.
 
-use dc_core::Identity;
+use core::Identity;
 
 /// Calculate PoC weight for a contributor
 pub fn calculate_poc_weight(identity: &Identity) -> u64 {

@@ -1,7 +1,7 @@
 //! GitHub API client
 
 use crate::{GitHubConfig, DetectedContribution, QualitySignals, analyze_complexity, estimate_effort_hours};
-use dc_core::{ContributionType, ContributionReference, GitHubReferenceType, DCError, DCResult};
+use core::{ContributionType, ContributionReference, GitHubReferenceType, DCError, DCResult};
 use serde::{Deserialize, Serialize};
 use tracing::{info, warn};
 

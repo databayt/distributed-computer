@@ -1,12 +1,12 @@
 [workspace]
 resolver = "2"
 members = [
-    "crates/dc-node",
-    "crates/dc-core",
-    "crates/dc-consensus",
-    "crates/dc-network",
-    "crates/dc-storage",
-    "crates/dc-oracle",
+    "crates/node",
+    "crates/core",
+    "crates/consensus",
+    "crates/network",
+    "crates/storage",
+    "crates/oracle",
 ]
 
 [workspace.package]

@@ -1,17 +1,18 @@
 [package]
-name = "dc-storage"
+name = "core"
 version.workspace = true
 edition.workspace = true
 authors.workspace = true
 license.workspace = true
-description = "Storage layer for Distributed Computer using RocksDB"
+description = "Core types and traits for Distributed Computer"
 
 [dependencies]
-dc-core = { path = "../dc-core" }
-
-rocksdb.workspace = true
 borsh.workspace = true
 serde.workspace = true
 serde_json.workspace = true
+ed25519-dalek.workspace = true
+sha2.workspace = true
+blake3.workspace = true
 thiserror.workspace = true
-tracing.workspace = true
+chrono.workspace = true
+uuid.workspace = true
