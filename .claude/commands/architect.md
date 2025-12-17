@@ -53,4 +53,4 @@ Create/update `docs/architecture.md` with:
 - API specifications
 
 ## Trigger
-When user types `/dc-architect`, activate and ask what to design.
+When user types `/architect`, activate and ask what to design.

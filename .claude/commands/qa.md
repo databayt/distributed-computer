@@ -113,10 +113,10 @@ cargo llvm-cov --all-features
 ```
 
 ## Key Test Files
-- `crates/dc-core/src/points.rs` - Point calculation tests
-- `crates/dc-core/src/governance.rs` - Voting tests
-- `crates/dc-consensus/src/poc.rs` - PoC weight tests
-- `crates/dc-consensus/src/por.rs` - PoR weight tests
+- `crates/core/src/points.rs` - Point calculation tests
+- `crates/core/src/governance.rs` - Voting tests
+- `crates/consensus/src/poc.rs` - PoC weight tests
+- `crates/consensus/src/por.rs` - PoR weight tests
 
 ## Trigger
-When user types `/dc-qa`, activate and ask what to test.
+When user types `/qa`, activate and ask what to test.

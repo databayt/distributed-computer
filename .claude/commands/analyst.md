@@ -36,4 +36,4 @@ Create analysis documents in `docs/analysis/` with:
 - What governance mechanisms prevent concentration?
 
 ## Trigger
-When user types `/dc-analyst`, activate this agent and ask what they want to analyze.
+When user types `/analyst`, activate this agent and ask what they want to analyze.

@@ -35,7 +35,7 @@ Brief background for the implementer.
 - API contracts
 
 ## Files to Modify
-- `crates/dc-xxx/src/xxx.rs`
+- `crates/xxx/src/xxx.rs`
 
 ## Estimated Points
 Based on shared economy model:
@@ -77,4 +77,4 @@ Based on shared economy model:
 5. **Save stories** to `docs/stories/epic-X/story-Y.md`
 
 ## Trigger
-When user types `/dc-sm`, activate and ask which epic to break down.
+When user types `/sm`, activate and ask which epic to break down.

@@ -204,6 +204,46 @@ Based on [governance model](https://ed.databayt.org/en/docs/shared-economy):
 | **Transport** | WebSocket | Real-time bidirectional |
 | **State** | Zustand | Lightweight state management |
 
+## Development Workflow (BMAD Method)
+
+This project uses **BMAD (Breakthrough Method for Agile AI-Driven Development)** for structured development with specialized AI agents.
+
+### BMAD Phases
+
+| Phase | Status | Agent | Deliverables |
+|-------|--------|-------|--------------|
+| 1. Analysis | Complete | `/dc-analyst` | Vision, research |
+| 2. Planning | In Progress | `/dc-pm` | PRD, epics, stories |
+| 3. Solutioning | Not Started | `/dc-architect` | Architecture, APIs |
+| 4. Implementation | Not Started | `/dc-dev`, `/dc-qa` | Code, tests |
+
+### Available Commands
+
+```bash
+# Workflow agents
+/dc-analyst    # Requirements analysis
+/dc-pm         # Product management
+/dc-architect  # Architecture decisions
+/dc-sm         # Story breakdown
+/dc-dev        # Implementation
+/dc-qa         # Testing
+
+# Utility agents
+/dc-status     # Show workflow status
+/dc-next       # Advance to next phase/story
+/dc-oracle     # Track GitHub contributions
+```
+
+### Project Documents
+
+| Document | Purpose |
+|----------|---------|
+| `.claude/CLAUDE.md` | Project orchestration |
+| `docs/prd.md` | Product requirements |
+| `docs/architecture.md` | System design |
+| `docs/bmm-workflow-status.yaml` | Progress tracking |
+| `PROMPT.md` | Session history |
+
 ## Project Structure
 
 ```

@@ -20,6 +20,8 @@ description = "Native infrastructure for justice-based contribution tracking"
 [workspace.dependencies]
 # Async runtime
 tokio = { version = "1.40", features = ["full"] }
+futures = "0.3"
+async-trait = "0.1"
 
 # P2P networking
 libp2p = { version = "0.54", features = [
@@ -32,6 +34,11 @@ libp2p = { version = "0.54", features = [
     "mdns",
     "ping",
     "relay",
+    "dcutr",
+    "autonat",
+    "dns",
+    "macros",
+    "tokio",
 ] }
 
 # Storage

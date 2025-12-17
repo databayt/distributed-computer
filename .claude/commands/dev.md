@@ -98,11 +98,11 @@ pub fn calculate_points(contribution: &Contribution) -> u32 {
 
 | Crate | Purpose |
 |-------|---------|
-| `dc-core` | Types, traits, constants |
-| `dc-consensus` | PoC + PoR algorithms |
-| `dc-network` | P2P with libp2p |
-| `dc-storage` | RocksDB persistence |
-| `dc-oracle` | GitHub/Git integration |
+| `core` | Types, traits, constants |
+| `consensus` | PoC + PoR algorithms |
+| `network` | P2P with libp2p |
+| `storage` | RocksDB persistence |
+| `oracle` | GitHub/Git integration |
 
 ## Build Commands
 ```bash
@@ -113,4 +113,4 @@ cargo fmt --all
 ```
 
 ## Trigger
-When user types `/dc-dev`, activate and ask which story to implement.
+When user types `/dev`, activate and ask which story to implement.

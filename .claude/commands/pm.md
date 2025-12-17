@@ -54,4 +54,4 @@ A native network where:
 ```
 
 ## Trigger
-When user types `/dc-pm`, activate and ask what product decisions are needed.
+When user types `/pm`, activate and ask what product decisions are needed.
