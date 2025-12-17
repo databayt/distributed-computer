@@ -1,0 +1,98 @@
+name: Contribution Claim
+description: Claim HWC points for a contribution
+title: "[CLAIM] "
+labels: ["contribution", "point-claim"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Contribution Categories & Weights
+
+        | Category | Weight | Examples |
+        |----------|--------|----------|
+        | **Technical Work** | 40% | Code, bugs, architecture |
+        | **Community** | 30% | Tutorials, translations, issue help |
+        | **Strategy** | 20% | Proposals, research, audits |
+        | **Ecosystem** | 10% | Blog posts, integrations |
+
+        **Minimum floor**: $45/hour equivalent
+        **Quality multiplier**: Up to 3.9x
+
+        ### Anti-Gaming Rules
+        - Account < 6 months: 0.5x
+        - > 100 commits/day: Review required
+        - Code churned in 30 days: -50%
+        - > 500 points: Peer validation required
+  - type: dropdown
+    id: category
+    attributes:
+      label: Contribution Category
+      options:
+        - "Technical Work - Code (lines × complexity × quality)"
+        - "Technical Work - Bug Fix (5 pts × severity)"
+        - "Technical Work - Architecture (100 pts flat)"
+        - "Community - Issue Resolution (10 pts/user unblocked)"
+        - "Community - Tutorial (500 pts base)"
+        - "Community - Translation (50 + per-key)"
+        - "Strategy - Feature Proposal (50 pts if accepted)"
+        - "Strategy - User Research (30 pts/interview)"
+        - "Strategy - Security Audit (200 + 50/vuln)"
+        - "Ecosystem - Blog Post (viewership scaled)"
+        - "Ecosystem - Integration (150 pts/user)"
+        - "Ecosystem - Education (50 pts/student)"
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference
+      description: Link to PR, commit, or proof of work
+      placeholder: "https://github.com/databayt/distributed-computer/pull/123"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What did you contribute?
+      placeholder: "Implemented X feature which enables Y"
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Contribution Metrics
+      value: |
+        - **Hours spent**:
+        - **Lines added** (if code):
+        - **Lines removed** (if code):
+        - **Files changed** (if code):
+        - **Complexity** (Low/Medium/High/Critical):
+        - **Has tests**: Yes/No
+        - **Has documentation**: Yes/No
+        - **Review approvals**:
+  - type: textarea
+    id: quality
+    attributes:
+      label: Quality Indicators
+      description: Evidence supporting quality multiplier
+      placeholder: |
+        - Tests added/updated
+        - Documentation added
+        - CI passing
+        - Peer review comments addressed
+  - type: input
+    id: wallet
+    attributes:
+      label: Wallet Address
+      description: Your ed25519 public key for HWC allocation
+      placeholder: "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY"
+  - type: checkboxes
+    id: attestation
+    attributes:
+      label: Attestation
+      options:
+        - label: I attest that this contribution is my own original work
+          required: true
+        - label: I understand that false claims result in reputation penalty
+          required: true

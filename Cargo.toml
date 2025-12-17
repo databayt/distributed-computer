@@ -1,0 +1,71 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dc-node",
+    "crates/dc-core",
+    "crates/dc-consensus",
+    "crates/dc-network",
+    "crates/dc-storage",
+    "crates/dc-oracle",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Databayt Community <community@databayt.org>"]
+license = "MIT"
+repository = "https://github.com/databayt/distributed-computer"
+description = "Native infrastructure for justice-based contribution tracking"
+
+[workspace.dependencies]
+# Async runtime
+tokio = { version = "1.40", features = ["full"] }
+
+# P2P networking
+libp2p = { version = "0.54", features = [
+    "kad",
+    "gossipsub",
+    "noise",
+    "tcp",
+    "yamux",
+    "identify",
+    "mdns",
+    "ping",
+    "relay",
+] }
+
+# Storage
+rocksdb = "0.22"
+
+# Serialization
+borsh = { version = "1.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Cryptography
+ed25519-dalek = { version = "2.1", features = ["serde", "rand_core"] }
+sha2 = "0.10"
+blake3 = "1.5"
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# CLI
+clap = { version = "4.5", features = ["derive"] }
+
+# Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# UUID
+uuid = { version = "1.10", features = ["v4", "serde"] }
+
+# HTTP client (for GitHub API)
+reqwest = { version = "0.12", features = ["json"] }
+
+# Git integration
+git2 = "0.19"

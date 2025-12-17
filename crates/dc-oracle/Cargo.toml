@@ -1,0 +1,19 @@
+[package]
+name = "dc-oracle"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "GitHub and Git oracle for automatic contribution tracking"
+
+[dependencies]
+dc-core = { path = "../dc-core" }
+
+tokio.workspace = true
+reqwest.workspace = true
+git2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+chrono.workspace = true

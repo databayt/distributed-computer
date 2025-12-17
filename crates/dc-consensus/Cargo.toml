@@ -1,0 +1,17 @@
+[package]
+name = "dc-consensus"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Proof of Contribution consensus for Distributed Computer"
+
+[dependencies]
+dc-core = { path = "../dc-core" }
+
+tokio.workspace = true
+borsh.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+sha2.workspace = true

@@ -1,0 +1,79 @@
+name: Bug Report
+description: Report a bug in the Distributed Computer
+title: "[BUG] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bug fixes earn **Technical Work (40%)** points. Severity multipliers apply:
+        - Critical: 4x points
+        - High: 3x points
+        - Medium: 2x points
+        - Low: 1x points
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear description of the bug
+      placeholder: "When I do X, Y happens instead of Z"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this bug?
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happens?
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How severe is this bug?
+      options:
+        - Critical - Network halt, data loss, security vulnerability
+        - High - Major feature broken, no workaround
+        - Medium - Feature broken but workaround exists
+        - Low - Cosmetic issue, minor inconvenience
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - OS:
+        - Rust version:
+        - Commit/version:
+        - Device type:
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs
+      description: Any error messages or logs
+      render: shell
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Fix Interest
+      options:
+        - label: I would like to fix this bug and earn HWC points

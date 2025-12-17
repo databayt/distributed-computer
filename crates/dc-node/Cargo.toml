@@ -1,0 +1,26 @@
+[package]
+name = "dc-node"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Distributed Computer node binary"
+
+[[bin]]
+name = "dc-node"
+path = "src/main.rs"
+
+[dependencies]
+dc-core = { path = "../dc-core" }
+dc-consensus = { path = "../dc-consensus" }
+dc-network = { path = "../dc-network" }
+dc-storage = { path = "../dc-storage" }
+dc-oracle = { path = "../dc-oracle" }
+
+tokio.workspace = true
+clap.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true

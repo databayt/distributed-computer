@@ -1,0 +1,148 @@
+# BMAD Configuration for Distributed Computer
+# Breakthrough Method for Agile AI Driven Development
+
+project:
+  name: distributed-computer
+  type: rust-blockchain
+  version: 0.1.0
+  description: Native infrastructure for justice-based sharing economy
+
+methodology:
+  track: bmad-method  # Quick Flow | BMad Method | Enterprise
+  phases:
+    - analysis
+    - planning
+    - solutioning
+    - implementation
+
+agents:
+  primary:
+    - dc-analyst
+    - dc-architect
+    - dc-pm
+    - dc-sm
+    - dc-dev
+    - dc-qa
+
+documentation:
+  prd: docs/prd.md
+  architecture: docs/architecture.md
+  stories: docs/stories/
+  status: docs/bmm-workflow-status.yaml
+
+# Token Information
+token:
+  name: Hogwarts Coin
+  symbol: HWC
+  distribution:
+    contributor_rewards: 0.60
+    treasury: 0.15
+    resource_providers: 0.10
+    development_fund: 0.10
+    emergency_reserve: 0.05
+
+# Contribution Model
+contribution:
+  categories:
+    technical: 0.40
+    community: 0.30
+    strategy: 0.20
+    ecosystem: 0.10
+  minimum_hourly_usd: 45
+  quality_multiplier_max: 3.9
+
+# Anti-Gaming Rules
+anti_gaming:
+  min_account_age_months: 6
+  max_commits_per_day: 100
+  churn_penalty_window_days: 30
+  churn_penalty_multiplier: 0.5
+  peer_validation_threshold_points: 500
+
+# Consensus
+consensus:
+  poc_weight: 0.50  # Proof of Contribution
+  por_weight: 0.30  # Proof of Resource
+  stake_weight: 0.20
+  block_time_secs: 6
+  finality_confirmations: 3
+
+# Device Types
+devices:
+  server:
+    reliability_tier: 5
+    min_contribution: 1000
+  desktop:
+    reliability_tier: 4
+    min_contribution: 500
+  laptop:
+    reliability_tier: 3
+    min_contribution: 200
+  tablet:
+    reliability_tier: 2
+    min_contribution: 50
+  mobile:
+    reliability_tier: 1
+    min_contribution: 10
+
+# Epic Structure
+epics:
+  - id: 1
+    name: P2P Network Foundation
+    status: planned
+    stories: 6
+    priority: P0
+  - id: 2
+    name: Consensus Implementation
+    status: planned
+    stories: 8
+    priority: P0
+  - id: 3
+    name: Contribution Tracking
+    status: planned
+    stories: 5
+    priority: P0
+  - id: 4
+    name: Resource Network
+    status: planned
+    stories: 6
+    priority: P1
+  - id: 5
+    name: GitHub Oracle
+    status: planned
+    stories: 4
+    priority: P1
+  - id: 6
+    name: TypeScript SDK
+    status: planned
+    stories: 4
+    priority: P1
+  - id: 7
+    name: Hogwarts Integration
+    status: planned
+    stories: 5
+    priority: P1
+  - id: 8
+    name: Governance Module
+    status: planned
+    stories: 5
+    priority: P2
+
+# Integration Points
+integrations:
+  github:
+    enabled: true
+    auto_track: true
+  git:
+    enabled: true
+  hogwarts:
+    repo: databayt/hogwarts
+    priority: first
+  codebase:
+    repo: databayt/codebase
+  nmbd:
+    repo: abdout/nmbd
+  databayt:
+    repo: abdout/databayt
+  template:
+    repo: abdout/template

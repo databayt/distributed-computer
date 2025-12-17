@@ -1,0 +1,78 @@
+name: Resource Contribution
+description: Register device for resource contribution
+title: "[RESOURCE] "
+labels: ["resource", "infrastructure"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Resource Contribution
+
+        Earn HWC by contributing compute, storage, and bandwidth from your devices.
+
+        | Device Type | Reliability Tier | Min Contribution |
+        |-------------|------------------|------------------|
+        | Server | 5 | 1000 units |
+        | Desktop | 4 | 500 units |
+        | Laptop | 3 | 200 units |
+        | Tablet | 2 | 50 units |
+        | Mobile | 1 | 10 units |
+
+        **Rewards**: Based on uptime × resources × reliability tier
+  - type: dropdown
+    id: device_type
+    attributes:
+      label: Device Type
+      options:
+        - Server (always on, high resources)
+        - Desktop (high resources, variable availability)
+        - Laptop (medium resources, variable availability)
+        - Tablet (light compute, good storage)
+        - Mobile (micro compute, variable connectivity)
+    validations:
+      required: true
+  - type: textarea
+    id: specs
+    attributes:
+      label: Device Specifications
+      value: |
+        - **CPU**:
+        - **RAM**:
+        - **Storage available**:
+        - **GPU** (if any):
+        - **Network speed**:
+        - **Expected uptime**:
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: Contribution Type
+      description: What resources will you contribute?
+      multiple: true
+      options:
+        - Compute (CPU cycles)
+        - GPU Compute (for ML/rendering)
+        - Storage (disk space)
+        - Bandwidth (network relay)
+    validations:
+      required: true
+  - type: input
+    id: availability
+    attributes:
+      label: Availability Hours
+      description: When is the device typically online?
+      placeholder: "24/7 or 9am-5pm EST weekdays"
+  - type: input
+    id: wallet
+    attributes:
+      label: Wallet Address
+      description: Your ed25519 public key for HWC rewards
+      placeholder: "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY"
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I understand that rewards are based on actual resource provision and uptime
+          required: true
+        - label: I will run the official dc-node software
+          required: true

@@ -1,0 +1,64 @@
+name: Feature Request
+description: Propose a new feature for the Distributed Computer
+title: "[FEATURE] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing! Feature proposals earn points under **Strategic Input (20%)**.
+
+        If accepted, you'll receive base points. If you also implement it, you earn Technical points.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One-sentence description of the feature
+      placeholder: "Add support for X to enable Y"
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Why is this feature needed? What problem does it solve?
+      placeholder: "Currently, users cannot... This feature would allow..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How should this be implemented?
+      placeholder: "We could implement this by..."
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What other approaches did you consider?
+  - type: dropdown
+    id: category
+    attributes:
+      label: Contribution Category
+      description: Which category best fits this feature?
+      options:
+        - Technical Work (40%) - Core infrastructure
+        - Community Engagement (30%) - User experience
+        - Strategic Input (20%) - Product direction
+        - Ecosystem Building (10%) - Integrations
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested Priority
+      options:
+        - P0 - Critical for MVP
+        - P1 - Important, should have
+        - P2 - Nice to have
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Implementation Interest
+      options:
+        - label: I would like to implement this feature and earn HWC points
